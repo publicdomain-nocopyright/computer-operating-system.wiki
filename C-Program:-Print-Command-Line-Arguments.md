@@ -1,5 +1,3 @@
-# C Program: Print Command-Line Arguments
-
 This program prints the command-line arguments passed to it.
 
 ## Code
