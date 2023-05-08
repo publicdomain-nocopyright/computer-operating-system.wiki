@@ -11,6 +11,12 @@ int main(int c, char **v) {
 }
 ```
 
+## Concise version
+```c
+#include <stdio.h>
+int main(int c, char **v) { while (--c) puts(*++v); }
+```
+
 ## Description
 
 The program takes command-line arguments and prints them to the console. The `main` function accepts two parameters:
