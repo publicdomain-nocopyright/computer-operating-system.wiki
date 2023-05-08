@@ -1,5 +1,11 @@
 This program prints the command-line arguments passed to it.
 
+## Concise version
+```c
+#include <stdio.h>
+int main(int c, char **v) { while (--c) puts(*++v); }
+```
+
 ## Code
 
 ```c
@@ -9,12 +15,6 @@ int main(int c, char **v) {
     while (--c)
         puts(*++v);
 }
-```
-
-## Concise version
-```c
-#include <stdio.h>
-int main(int c, char **v) { while (--c) puts(*++v); }
 ```
 
 ## Description
